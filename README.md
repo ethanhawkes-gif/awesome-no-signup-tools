@@ -52,6 +52,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [MindMup](https://www.mindmup.com/) - Browser-based mind mapping tool, no signup required to create a map.
 - [Privnote](https://privnote.com/) - Creates a self-destructing note that deletes itself after being read once, no signup required.
 - [TryCalculatingNow](https://trycalculatingnow.com/) - GPA, final grade, percentage, and compound-interest calculators with no signup.
+- [HoursSolved](https://hourssolved.com) - Free work hours and time card calculator with breaks, overtime, and estimated pay, no signup required.
 
 ## Privacy
 
