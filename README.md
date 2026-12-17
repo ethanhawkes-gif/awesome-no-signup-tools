@@ -52,6 +52,7 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [MindMup](https://www.mindmup.com/) - Browser-based mind mapping tool, no signup required to create a map.
 - [Privnote](https://privnote.com/) - Creates a self-destructing note that deletes itself after being read once, no signup required.
 - [TryCalculatingNow](https://trycalculatingnow.com/) - GPA, final grade, percentage, and compound-interest calculators with no signup.
+- [FocusedSolved](https://focusedsolved.com) - Free Pomodoro and focus timer with 25-minute sessions, breaks and on-device task tracking, no signup required.
 
 ## Privacy
 
