@@ -26,6 +26,8 @@ Know a tool that fits? See the contributing guidelines (linked in the badge abov
 - [goQR.me](https://goqr.me/) - Generates QR codes in PNG, EPS, and SVG, no signup required.
 - [RANDOM.ORG](https://www.random.org/) - True random number, sequence, and password generator, no signup required for the free tools.
 
+- [DeviceSolved](https://www.devicesolved.com) - Free browser device tests for microphone, webcam, keyboard, mouse, screen and touchscreen; tests run locally, no signup.  ## DevTools
+
 ## DevTools
 
 - [Diffchecker](https://www.diffchecker.com/) - Compare text, files, images, or JSON side-by-side; no signup required for standard diffs.
